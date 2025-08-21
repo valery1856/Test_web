@@ -1,6 +1,5 @@
 import requests
 
-# Сгенерированные фейковые учетные данные для сайтов
 WEB_CREDENTIALS = {
     },
     "gitverse": {
